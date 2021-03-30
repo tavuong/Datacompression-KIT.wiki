@@ -14,36 +14,43 @@ Demo- für die Codierung eines Bilders aus JPEG mit OPencv
 - Object Orientierte Programming 
 
 # Commandos
-input file is defined in config.py 
+input file is defined in config.py
+ 
 output files are definde in config.py
+
 python codecKIT-vuong.py
 
 Input Block-length --> numberBlock
+
 Input 2D Lowpass length ---> nbit (Lowpass-example : Lowpass nbit * nbit of spectrals, rest set to o)
+
 blocks: ouput-folder with png-files for blocks
 
-modus P =Process        : Blocks generate, DCT and Idct to reconstruction:
-                            - blocks/ images blocks (*.png)
-                            - spect/  spect- blocks (*.png)
-                            - filter/ filter- blocks (*.png)
-                            - recon/  recon- blocks (*.png)
-                            img_out / movieori.gif file of image blocks
-                                      moviespect.gif file of spect blocks
-                                      moviefilter.gif file of filter blocks
-                                      movierecont.gif file of recont blocks
-                                      spectNN.jpg  spec-blocks in ful-images
-                                      filterNN.jpg  filter of spec-blocks in ful-images
-                                      reconNN.jpg reconstruction images
+modus P =Process : Blocks generate, DCT and Idct to reconstruction:
+- blocks/ images blocks (*.png)
+- spect/  spect- blocks (*.png)
+- filter/ filter- blocks (*.png)
+- recon/  recon- blocks (*.png)
+- img_out / movieori.gif file of image blocks
+- moviespect.gif file of spect blocks
+- moviefilter.gif file of filter blocks
+- movierecont.gif file of recont blocks
+- spectNN.jpg  spec-blocks in ful-images
+- filterNN.jpg  filter of spec-blocks in ful-images
+- reconNN.jpg reconstruction images
 
-modus G= Blocks         : Blocks generate
-                            - blocks/ images blocks (*.png)
-                            img_out / movieori.gif file of blocks
+modus G= Blocks : Blocks generate
+- blocks/ images blocks (*.png)
+- img_out / movieori.gif file of blocks
 
-modus M= Mini Block in Image   : Blocks in big Image generate
-                                - blocks/ images blocks (*.png) but mappinfg in big images
-                                img_out / movieori-map.gif file of blocks
-# In Git: Example  for datacompression by 64*64 Image, block: 16*16, lowpass_Filter 4*4
-# In Git for Entwickler: dont push your processed Data to GIT
+modus M= Mini Block in Image : Blocks in big Image generate
+- blocks/ images blocks (*.png) but mappinfg in big images
+- img_out / movieori-map.gif file of blocks
+
+# Notice: 
+> **Entwickler: dont push your processed Data to GIT**
+
+>In GIT  Example  for datacompression by 64*64 Image, block: 16*16, lowpass_Filter 4*4
 
 # Status:
 - Beispiel Frame Work für block-codierung 
